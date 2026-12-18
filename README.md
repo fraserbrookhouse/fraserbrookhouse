@@ -1,6 +1,6 @@
 ### Hi, I'm Fraser <img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px">
 
-Salesforce developer in London, moving into a senior developer role in January 2027. Outside work, I build small web and mobile projects and learn languages.
+Salesforce developer in London. Outside work, I build small web and mobile projects and learn languages.
 
 I like building useful things that people can try straight away. Most of what's on this profile is a side project built to learn something specific.
 
